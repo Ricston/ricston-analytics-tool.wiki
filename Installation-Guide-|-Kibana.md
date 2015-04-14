@@ -19,7 +19,7 @@ elasticsearch: "http://myelasticsearch.mydomain.com:9200"
 ```
 
 ###Importing Dashboards
-A bunch of default dashboards for all data collected by the Statistics Collector Service, including Mule KPIs, have already been set up. All dashboards are available in GIT at this location: https://malta.ricston.com/gitblit/git/mule-statistics-collector.git in folder /kibana-dashboards.
+A bunch of default dashboards for all data collected by the Statistics Collector Service, including Mule KPIs, have already been set up. All dashboards are available in GIT at this location: https://github.com/Ricston/ricston-analytics-tool in folder /kibana-dashboards.
 
 Dashboards can be imported into Kibana by:
 * Log into Kibana
