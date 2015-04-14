@@ -23,13 +23,13 @@ Collectors are the classes that make the actual collection from JMX. If you need
 
 All collectors must inherit _com.ricston.statistics.collector.AbstractCollector_, and must implement the following method:
 
-```
+```java
 public abstract List<? extends AbstractCollectorStatistics> collect(MBeanServerConnection mbeanServer) throws IOException, MalformedObjectNameException, AttributeNotFoundException, InstanceNotFoundException, MBeanException, ReflectionException;
 ```
 
 This method is where the actual collection should happen. An instance of javax.management.MBeanServerConnection will be passed as parameter which can be used to query the JMX API. A list of AbstractCollectorStatistics should be returned. The following shows an example of a simple collector, the _com.ricston.statistics.collector.OperatingSystemCollector_.
 
-```
+```java
 @Component
 public class OperatingSystemCollector extends AbstractCollector{
      
