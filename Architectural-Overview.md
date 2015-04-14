@@ -1,5 +1,7 @@
 ### Introduction
 
+Side note: In this introduction, we use Mule as the system to be monitored. Its important to notice that RAT can monitor not just Mule, but practically any system that runs on top of a JVM.
+
 The Mule Management Console is Mule's solution to monitor and manage Mule instances. MMC offers a wide variety of features which our ELK solution will not touch, such as:
 
 * Deploying applications to Mule instances
