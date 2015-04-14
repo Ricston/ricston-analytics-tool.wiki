@@ -47,7 +47,7 @@ Lets say we form part of a diving company that provides a web service implemente
 
 The Data Analysis Connector can be used to extract the age out of the Mule payloads and save it for analysis. For example, this is how our web-service flow would look:
 
-```
+```xml
 <flow name="DivingApplicationFlow" doc:name="DivingApplicationFlow ">
     <http:inbound-endpoint host="localhost" port="${service.port}" path="register" doc:name="HTTP" exchange-pattern="request-response"/>
     <cxf:jaxws-service serviceClass="com.ricston.diving.IRegistration" doc:name="CXF" />
