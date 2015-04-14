@@ -4,7 +4,6 @@ Statistic Collector Service is available as a zip file. Installing is very simpl
 ###Configuring
 Before running the statistics collector, the configuration file found in _${STATISTICS_COLLECTOR_HOME}/conf/collector.properties_ needs to be amended to match your environment. There are only a couple of properties shown below which needs to be configured, mainly include the JMX host, port and path, the Elastic Search host and port, and the cron expression that determine at what time/how often the collector collects the data.
 
-Configuration File
 ```
 cron=0/1 * * * * ?
 jmx.host=localhost
