@@ -83,7 +83,7 @@ The main collector class _com.ricston.statistics.main.Collector_ is the one resp
 * open connection with JMX using the auto-wired _com.ricston.statistics.jmx.Connector_ class
 * loop through all auto-wired collectors and call _collect(MBeanServer)_
 * close JMX connection
-* return a Map of Lists of all collected statistics _Map<StatisticsType, List<? extends AbstractCollectorStatistics>>_
+* return a Map of Lists of all collected statistics _Map\<StatisticsType, List\<? extends AbstractCollectorStatistics\>\>_
 
 ###Elastic Search Upload
 Uploading to Elastic Search is the responsibility of the class _com.ricston.statistics.main.ElasticSearchUpload_. Host and port of Elastic Search are retrieved from properties in collector.properties:
@@ -96,7 +96,7 @@ elasticsearch.port=9200
 Elastic Search Upload uses Apache Commons HTTP Client to perform the HTTP requests. It has 2 main methods to upload the data:
 * _uploadData(AbstractCollectorStatistics stat)_
   * given one single statistic, convert to JSON using com.ricston.statistics.json.StatisticsToJson and upload to Elastic Search using Apache HTTP Client
-* _uploadBulkData(StatisticsType type, List<? extends AbstractCollectorStatistics> stats)_
+* _uploadBulkData(StatisticsType type, List\<? extends AbstractCollectorStatistics\> stats)_
   * given a list of statistics, and what statistic type the list contains, convert to JSON using _com.ricston.statistics.json.StatisticsToJson_, and upload to Elastic Search using the bulk API using Apache HTTP Client
 
 ###Schedule
