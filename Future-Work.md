@@ -1,0 +1,3 @@
+### Monitor Other Servers
+
+This tool, especially the Statistics Collector Service, is built in a way to be very flexible and extensible. The architecture of the Statistics Collector Service allows it to very easily add more collectors, and adapt it for other products such as Tomcat, JBoss, Glassfish ... Currently there are two specific Mule collectors, the Mule flows collector, and the Mule KPIs collector. The application uses Spring internally and all collectors are auto-wired. Ideally in the future, the Mule collectors are extracted from the core of the collectors, and a plugin like architecture is applied where the Mule collectors will be installed as an extra set of collectors as a plugin. Other servers like Tomcat, and JBoss can have their own collector plugins.
