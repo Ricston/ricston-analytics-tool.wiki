@@ -29,13 +29,13 @@ Kibana is the visual component. It can be very easily configured to connect with
 
 The Statistics Collector is a bespoke product built by Ricston to collect statistics from any Java VM through JMX. The collected information is stored in Elastic Search for later analysis. Out of the box it comes with all the default JVM configuration. It collects information such as garbage collection, memory pools, CPU usage… RAT also provides pre-configured dashboards that can visualise this information, and it all happens in real-time.
 
-![](http://ricston.com/blog/wp-content/uploads/2015/04/Screen-Shot-2014-12-23-at-12.27.35.png)
+![](http://ricston.com/wp-content/uploads/2015/04/Screen-Shot-2014-12-23-at-12.27.35.png)
 
 While this information might be useless for the business analysis, it is extremely useful to the operations team.
 
 Another very strong feature for the operations team is the log analysis feature. With the use of Log Stash, logs can be collected, parsed and stored in Elastic Search. With Kibana, we can visualise, and query for particular logs. RAT provides out of the box configuration files for Mule for Log Stash, and a dashboard for Kibana.
 
-![](http://ricston.com/blog/wp-content/uploads/2015/04/Kibana_3_-_Mule_Logstash_Search_-_2014-12-23_12.54.33.png)
+![](http://ricston.com/wp-content/uploads/2015/04/Kibana_3_-_Mule_Logstash_Search_-_2014-12-23_12.54.33.png)
 
 However this is not the strongest point of RAT. As we said in our introduction, the aim of RAT is to help you analyse your business data to support your business decisions. The way we deal with the data collection is different for each product. In this blog post, we show you how we perform data collection for Mule ESB. This works for both Mule CE and Mule EE.
 
@@ -68,11 +68,11 @@ This information will first be stored locally in a temporary location, until the
 
 This is all very interesting. But what if now the business wants to check the number of applications received from 18 year olds? Kibana allows you to run queries against your data, so to show this result to your business owner, just use the query ‘age:18’ as shown below:
 
-![](http://ricston.com/blog/wp-content/uploads/2015/04/Screen-Shot-2014-09-12-at-15.20.05.png)
+![](http://ricston.com/wp-content/uploads/2015/04/Screen-Shot-2014-09-12-at-15.20.05.png)
 
 What if now your business owner asks you the big question: ‘Can you please compare for me the number of applications by people aged between 0 to 18, with people aged between 50 to 100?’ In Kibana, using the out of the box dashboard provided with RAT, it is very easy. Just create two queries, ‘age:[0 TO 18]’ and another one ‘age:[50 TO 100]’. As you can see below, you business owner will get this information immediately:
 
-![](http://ricston.com/blog/wp-content/uploads/2015/04/Screen-Shot-2014-09-12-at-15.21.09.png)
+![](http://ricston.com/wp-content/uploads/2015/04/Screen-Shot-2014-09-12-at-15.21.09.png)
 
 Also remember that all this information is almost in real-time!
 
